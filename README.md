@@ -1,4 +1,4 @@
-![Hectorasoobi: software, UAV and robotics R&D, defense industry](assets/cover.png)
+![Hectorasoobi: software, UAV and robotics R&D, defense industry](assets/cover.svg)
 
 I'm a third-year Management Information Systems student at Işık University in Istanbul, and I work where software meets aerospace, robotics and the defense industry. I lead the aerodynamics of a hybrid drone in a six-person team, build my own rover, support TÜBİTAK research projects at INTALA LAB, and write web, mobile and 3D software.
 
